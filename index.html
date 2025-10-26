@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ailton & Brenda - Chá de Panela 💍</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Ailton & Brenda</h1>
+    <p class="mensagem">
+      Depois de namorar, namorar… namorar. <br>
+      Anunciamos que vamos enfim morar juntos (finalmente)!<br>
+      Agora teremos o nosso cantinho.<br>
+      E para marcar esse novo capítulo das nossas vidas, contamos com você para a tão sonhada:<br>
+      <strong>Montagem da nossa casa nova!</strong> ❤️
+    </p>
+  </header>
+
+  <main>
+    <h2>Lista de Presentes</h2>
+    <button id="btn-filtrar">Mostrar apenas disponíveis</button>
+    <div id="lista-presentes" class="grid"></div>
+  </main>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <h3 id="modal-nome"></h3>
+      <p id="modal-valor"></p>
+      <p>Envie via Pix para:</p>
+      <p><strong>57ae5a5f-7172-4e00-875c-a9aef4135821</strong></p>
+      <p>Use o valor exato do presente 💸</p>
+      <div id="sucesso" style="display:none;">✅ Presente confirmado!</div>
+      <button id="btn-confirmar">Confirmar pagamento</button>
+      <button id="btn-fechar">Fechar</button>
+    </div>
+  </div>
+</body>
+</html>
